@@ -38,6 +38,8 @@ text_splitter = RecursiveCharacterTextSplitter(
 # creating the chunks
 chunks = text_splitter.split_documents(raw_documents)
 
+print(f"Number of chunks created: {len(chunks)}")
+
 # creating unique ID's
 uuids = [str(uuid4()) for _ in range(len(chunks))]
 

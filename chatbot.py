@@ -50,6 +50,7 @@ def stream_response(message, history):
         While answering, you don't use your internal knowledge, 
         but solely the information in the "The knowledge" section.
         You don't mention anything to the user about the povided knowledge.
+        If user as you about the data I provided you then say which data you are talking about. Unless I provide you the data in the history like which user sent you.
 
         The question: {message}
 
